@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/hemant2186/leetcode-solutions/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3524-find-x-value-of-array-i](https://github.com/hemant2186/leetcode-solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/hemant2186/leetcode-solutions/tree/master/3525-find-x-value-of-array-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/hemant2186/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/hemant2186/leetcode-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/hemant2186/leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/hemant2186/leetcode-solutions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -413,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1386-cinema-seat-allocation](https://github.com/hemant2186/leetcode-solutions/tree/master/1386-cinema-seat-allocation) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/hemant2186/leetcode-solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/hemant2186/leetcode-solutions/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/hemant2186/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/hemant2186/leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/hemant2186/leetcode-solutions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Hash Table
@@ -592,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/hemant2186/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/hemant2186/leetcode-solutions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3524-find-x-value-of-array-i](https://github.com/hemant2186/leetcode-solutions/tree/master/3524-find-x-value-of-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/hemant2186/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/hemant2186/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/hemant2186/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Simulation
@@ -1096,6 +1099,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2076-process-restricted-friend-requests](https://github.com/hemant2186/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/hemant2186/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/hemant2186/leetcode-solutions/tree/master/3310-remove-methods-from-project) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/hemant2186/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## DP on Trees
 |  |
 | ------- |
@@ -1134,6 +1138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0802-find-eventual-safe-states](https://github.com/hemant2186/leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/hemant2186/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/hemant2186/leetcode-solutions/tree/master/1976-number-of-ways-to-arrive-at-destination) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/hemant2186/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -1250,6 +1255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0943-find-the-shortest-superstring](https://github.com/hemant2186/leetcode-solutions/tree/master/0943-find-the-shortest-superstring) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/hemant2186/leetcode-solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/hemant2186/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Bracket Sequences
 |  |
 | ------- |
